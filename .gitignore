@@ -1,0 +1,7 @@
+.downloads/
+.tools/
+dist/
+*.bak
+*.backup-*
+*.zip
+*.7z
